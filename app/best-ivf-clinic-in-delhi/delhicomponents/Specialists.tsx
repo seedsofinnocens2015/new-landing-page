@@ -44,15 +44,6 @@ export default function Specialists() {
       location: 'Malviya Nagar, New Delhi',
       image: '/gads/assets/image/doctor/Dr. Lisha Singh.jpg', // Update with actual image path
     },
-    {
-        id: 4,
-        name: 'Dr. Monika Maan',
-        qualifications: 'MBBS, MS (Obstetrics & Gynecology), Fellowship in ART',
-        specialization: 'IVF, Personalized Treatment Protocols, Patient Empowerment',
-        experience: '12+ Years',
-        location: 'Pitampura, New Delhi',
-        image: '/gads/assets/image/doctor/Monika.png', // Update with actual image path
-      },
   ];
 
   return (

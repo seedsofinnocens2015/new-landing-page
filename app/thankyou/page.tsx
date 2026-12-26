@@ -110,7 +110,7 @@ function ThankYouContent() {
                 Call Us Now
               </a>
               <a
-                href="mailto:info@seedsofinnocens.com"
+                href="mailto:info@seedsofinnocence.com"
                 className="flex items-center justify-center gap-2 px-6 py-3 border border-gray-300 text-gray-700 rounded-lg hover:bg-gray-50 transition-colors"
               >
                 <svg
@@ -131,7 +131,7 @@ function ThankYouContent() {
                 Email Us
               </a>
             </div>
-          </div>         
+          </div>
         </div>
       </div>
     </div>

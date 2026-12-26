@@ -27,7 +27,7 @@ export default function Navbar() {
                     <div className="flex items-center gap-3">
                         {/* Phone Button */}
                         <a 
-                            href="tel:+918826690034" 
+                            href="tel:+919228174019" 
                             className="flex items-center gap-2 px-5 py-2.5 rounded-full border border-black bg-white text-black hover:bg-gray-50 transition-colors whitespace-nowrap"
                         >
                             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -43,7 +43,7 @@ export default function Navbar() {
                                     </path>
                                 </g>
                             </svg>
-                            <span className="text-sm font-medium">88266 90034</span>
+                            <span className="text-sm font-medium">92281 74019</span>
                         </a>
 
                         {/* Book Appointment Button */}

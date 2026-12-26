@@ -86,7 +86,7 @@ export default function FindUsHere() {
                 {/* Phone Number in Rounded Box */}
                 {/* <div className="flex-1 px-4 py-3 bg-white">
                   <p className="text-gray-800 text-base md:text-lg font-medium">
-                  92402 92797
+                  92281 74007
                   </p>
                 </div> */}
               </div>

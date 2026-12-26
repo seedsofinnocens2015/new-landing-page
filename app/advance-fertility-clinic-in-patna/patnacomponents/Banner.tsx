@@ -8,7 +8,7 @@ export default function Banner() {
    const [formData, setFormData] = useState({
     fullName: '',
     phoneNumber: '',
-    center: '',
+    center: 'Patna, Bihar',
     message: '',
   });
   const [isLoading, setIsLoading] = useState(false);
@@ -176,26 +176,26 @@ export default function Banner() {
                   disabled={isLoading}
                 >
                   <option value="" disabled>Select Center</option>
-                  <option value="Malviya Nagar, Delhi">Malviya Nagar, Delhi</option>
-                  <option value="Ghaziabad, Uttar Pradesh">Ghaziabad, Uttar Pradesh</option>
-                  <option value="Lucknow, Uttar Pradesh">Lucknow, Uttar Pradesh</option>
-                  <option value="Agra, Uttar Pradesh">Agra, Uttar Pradesh</option>
-                  <option value="Gorakhpur, Uttar Pradesh">Gorakhpur, Uttar Pradesh</option>
                   <option value="Patna, Bihar">Patna, Bihar</option>
+                  <option value="Agra, Uttar Pradesh">Agra, Uttar Pradesh</option>
                   <option value="Faridabad, Haryana">Faridabad, Haryana</option>
+                  <option value="Ghaziabad, Uttar Pradesh">Ghaziabad, Uttar Pradesh</option>
+                  <option value="Gorakhpur, Uttar Pradesh">Gorakhpur, Uttar Pradesh</option>
                   <option value="Gurugram, Haryana">Gurugram, Haryana</option>
-                  <option value="Ranchi, Jharkhand">Ranchi, Jharkhand</option>
-                  <option value="Haldwani, Uttarakhand">Haldwani, Uttarakhand</option>
                   <option value="Guwahati, Assam">Guwahati, Assam</option>
-                  <option value="Kasaragod, Kerala">Kasaragod, Kerala</option>
+                  <option value="Haldwani, Uttarakhand">Haldwani, Uttarakhand</option>
+                  <option value="Janakpuri, New Delhi">Janakpuri, New Delhi</option>
                   <option value="Kanpur, Uttar Pradesh">Kanpur, Uttar Pradesh</option>
+                  <option value="Kasaragod, Kerala">Kasaragod, Kerala</option>
                   <option value="Kochi, Kerala">Kochi, Kerala</option>
-                  <option value="Pitampura, New Delhi">Pitampura, New Delhi</option>
+                  <option value="Kolkata">Kolkata</option>
+                  <option value="Lucknow, Uttar Pradesh">Lucknow, Uttar Pradesh</option>
+                  <option value="Malviya Nagar, Delhi">Malviya Nagar, Delhi</option>
                   <option value="Meerut, Uttar Pradesh">Meerut, Uttar Pradesh</option>
                   <option value="Muzaffarpur, Bihar">Muzaffarpur, Bihar</option>
+                  <option value="Pitampura, New Delhi">Pitampura, New Delhi</option>
+                  <option value="Ranchi, Jharkhand">Ranchi, Jharkhand</option>
                   <option value="Srinagar, J&K">Srinagar, J&K</option>
-                  <option value="Janakpuri, New Delhi">Janakpuri, New Delhi</option>
-                  <option value="Kolkata">Kolkata</option>
                 </select>
                 <div className="absolute right-4 top-1/2 -translate-y-1/2 pointer-events-none">
                   <svg

@@ -121,7 +121,7 @@ export default function DrGauriAgarwalPage() {
             <a className="primary-button" href="#schedule">
               Schedule a Visit
             </a>
-            <a className="phone-button" href="tel:+919810350512">
+            <a className="phone-button" href="tel:+919228174041">
               <svg
                 aria-hidden="true"
                 viewBox="0 0 24 24"
@@ -135,7 +135,7 @@ export default function DrGauriAgarwalPage() {
               >
                 <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.2 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.33 1.77.62 2.61a2 2 0 0 1-.45 2.11L8 9.72a16 16 0 0 0 6.28 6.28l1.28-1.28a2 2 0 0 1 2.11-.45c.84.29 1.71.5 2.61.62A2 2 0 0 1 22 16.92Z" />
               </svg>
-              <span>+91 98103 50512</span>
+              <span>+91 92281 74041</span>
             </a>
           </div>
         </div>
@@ -292,28 +292,28 @@ export default function DrGauriAgarwalPage() {
 
       <section className={helpingStyles.helpingSection} aria-labelledby="helping-title">
         <div className={helpingStyles.helpingCopy}>
-            <p className={helpingStyles.helpingEyebrow}>
-              <span aria-hidden="true">✣</span>
-              WHO I HELP
-            </p>
-            <h2 id="helping-title">I specialize in helping...</h2>
+          <p className={helpingStyles.helpingEyebrow}>
+            <span aria-hidden="true">✣</span>
+            WHO I HELP
+          </p>
+          <h2 id="helping-title">I specialize in helping...</h2>
 
-            <ul className={helpingStyles.helpingList}>
-              {[
-                "Couples who have gone through failed IVF cycles;",
-                "Women with low AMH and reduced ovarian reserve;",
-                "Couples navigating difficult fertility journeys with advanced genetic testing;",
-                "Patients seeking personalised IVF, ICSI, or donor programme guidance;",
-                "Women with recurrent pregnancy loss or repeated implantation failure;",
-                "Couples who need compassionate clarity before choosing their next fertility step.",
-              ].map((item) => (
-                <li key={item}>
-                  <span aria-hidden="true">✓</span>
-                  {item}
-                </li>
-              ))}
-            </ul>
-          </div>
+          <ul className={helpingStyles.helpingList}>
+            {[
+              "Couples who have gone through failed IVF cycles;",
+              "Women with low AMH and reduced ovarian reserve;",
+              "Couples navigating difficult fertility journeys with advanced genetic testing;",
+              "Patients seeking personalised IVF, ICSI, or donor programme guidance;",
+              "Women with recurrent pregnancy loss or repeated implantation failure;",
+              "Couples who need compassionate clarity before choosing their next fertility step.",
+            ].map((item) => (
+              <li key={item}>
+                <span aria-hidden="true">✓</span>
+                {item}
+              </li>
+            ))}
+          </ul>
+        </div>
 
         <div className={helpingStyles.helpingVisuals} aria-hidden="true">
           <div className={`${helpingStyles.helpingImage} ${helpingStyles.helpingImageOne}`}>
@@ -325,7 +325,7 @@ export default function DrGauriAgarwalPage() {
         </div>
       </section>
 
-      <section className={bookingStyles.bookingSection}  aria-labelledby="booking-title">
+      <section className={bookingStyles.bookingSection} aria-labelledby="booking-title">
         <div className={bookingStyles.bookingHeader}>
           <h2 id="booking-title">Simple Booking Process</h2>
           <p>
@@ -489,7 +489,7 @@ export default function DrGauriAgarwalPage() {
           Achievements and Awards
         </p>
         <h2>
-        Award-Winning Fertility Pioneer
+          Award-Winning Fertility Pioneer
         </h2>
 
         <div className={awardsStyles.awardsGrid}>
@@ -501,19 +501,19 @@ export default function DrGauriAgarwalPage() {
             { src: "/gads/assets/image/dr-gauri-agarwal/award5.png", alt: "Award logo 5" },
             { src: "/gads/assets/image/dr-gauri-agarwal/award6.png", alt: "Award logo 6" },
           ].map((award) => (
-              <ScrollReveal
-                className={awardsStyles.awardLogo}
-                direction="up"
-                key={award.alt}
-              >
-                <Image
-                  src={award.src}
-                  alt={award.alt}
-                  width={150}
-                  height={70}
-                />
-              </ScrollReveal>
-            ))}
+            <ScrollReveal
+              className={awardsStyles.awardLogo}
+              direction="up"
+              key={award.alt}
+            >
+              <Image
+                src={award.src}
+                alt={award.alt}
+                width={150}
+                height={70}
+              />
+            </ScrollReveal>
+          ))}
         </div>
       </section>
 
@@ -544,11 +544,11 @@ export default function DrGauriAgarwalPage() {
             <Link className={footerStyles.footerLogo} href="/" aria-label="Home">
               <Image src="/gads/assets/image/dr-gauri-agarwal/logo.png" alt="Dr. Gauri Agarwal" width={166} height={60} />
             </Link>
-            <a className={footerStyles.phone} href="tel:+919810350512">
-              +91 98103 50512
+            <a className={footerStyles.phone} href="tel:+919228174041">
+              +91 92281 74041
             </a>
-            <a className={footerStyles.email} href="mailto:info@seedsofinnocens.com">
-              info@seedsofinnocens.com
+            <a className={footerStyles.email} href="mailto:info@seedsofinnocence.com">
+              info@seedsofinnocence.com
             </a>
 
             <h2 className={footerStyles.followTitle}>Follow Us</h2>
@@ -588,74 +588,49 @@ export default function DrGauriAgarwalPage() {
             </div>
           </div>
 
-          <nav className={footerStyles.footerNav} aria-label="Fertility Treatment">
-            <h2>Fertility Treatment</h2>
-            <Link href="/fertility-treatments/ivf/">IVF</Link>
-            <Link href="/fertility-treatments/icsi/">ICSI</Link>
-            <Link href="/fertility-treatments/iui/">IUI</Link>
-            <Link href="/male-infertility-treatments/male-infertility-treatment-in-india/">
-              Male Infertility
-            </Link>
-            <Link href="/ivf-procedures-preservation/egg-freezing/">Egg Freezing</Link>
-            <Link href="/fertility-treatments/blastocyst-transfer/">Blastocyst Transfer</Link>
-            <Link href="/fertility-treatments/ovulation-induction/">Ovulation Induction</Link>
-            <Link href="/fertility-treatments/follicular-monitoring/">Follicular Monitoring</Link>
-            <Link href="/male-infertility-treatments/tesa-pesa/">TESA/PESA</Link>
-          </nav>
-
-          <nav className={footerStyles.footerNav} aria-label="Quick Links">
-            <h2>Quick Links</h2>
-            <Link href="/ivf-doctor/">Our Doctors</Link>
-            <Link href="/contact/centre-locator/">Our Centres</Link>
-            <Link href="/contact/careers/">Careers</Link>
-            <Link href="/contact/feedback/">Feedback</Link>
-            <Link href="/contact/call-back-form/">Contact</Link>
-            <Link href="/privacy-policy/">Privacy Policy</Link>
-            <Link href="/terms-and-conditions/">Terms &amp; Conditions</Link>
-            <Link href="/disclaimer/">Disclaimer</Link>
-          </nav>
-
           <div className={footerStyles.locations} aria-label="Our Locations">
             <h2>Our Locations</h2>
 
-            <a
-              className={footerStyles.locationItem}
-              href="https://maps.app.goo.gl/8XwEsr6pwaKETVDz9"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              <h3>Ghaziabad</h3>
-              <p>
-                Opp. Nehru Stadium Jogging Track, Ram Nagar, Pocket L, Nehru
-                Nagar III, Ghaziabad, UP 201001
-              </p>
-            </a>
+            <div className={footerStyles.locationsGrid}>
+              <a
+                className={footerStyles.locationItem}
+                href="https://maps.app.goo.gl/8XwEsr6pwaKETVDz9"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <h3>Ghaziabad</h3>
+                <p>
+                  Opp. Nehru Stadium Jogging Track, Ram Nagar, Pocket L, Nehru
+                  Nagar III, Ghaziabad, UP 201001
+                </p>
+              </a>
 
-            <a
-              className={footerStyles.locationItem}
-              href="https://maps.app.goo.gl/hGPHxVYrB8PbP5YXA"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              <h3>Malviya Nagar</h3>
-              <p>
-                3, Opposite Aurobindo College, MMTC Colony, Malviya Nagar, New
-                Delhi 110017
-              </p>
-            </a>
+              <a
+                className={footerStyles.locationItem}
+                href="https://maps.app.goo.gl/hGPHxVYrB8PbP5YXA"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <h3>Malviya Nagar</h3>
+                <p>
+                  3, Opposite Aurobindo College, MMTC Colony, Malviya Nagar, New
+                  Delhi 110017
+                </p>
+              </a>
 
-            <a
-              className={footerStyles.locationItem}
-              href="https://maps.app.goo.gl/chEJhvmZJxEEZRqh6"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              <h3>Gurugram</h3>
-              <p>
-                Plot No-2, Near Nagar Nigam Office, Sector 42, Gurugram,
-                Haryana 122009
-              </p>
-            </a>
+              <a
+                className={footerStyles.locationItem}
+                href="https://maps.app.goo.gl/chEJhvmZJxEEZRqh6"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <h3>Gurugram</h3>
+                <p>
+                  Plot No-2, Near Nagar Nigam Office, Sector 42, Gurugram,
+                  Haryana 122009
+                </p>
+              </a>
+            </div>
           </div>
         </div>
 

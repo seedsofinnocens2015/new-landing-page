@@ -7,32 +7,32 @@ import styles from "./appointment.module.css";
 
 const centers = [
   "Malviya Nagar, Delhi",
-  "Ghaziabad, Uttar Pradesh",
-  "Lucknow, Uttar Pradesh",
   "Agra, Uttar Pradesh",
-  "Gorakhpur, Uttar Pradesh",
-  "Patna, Bihar",
   "Faridabad, Haryana",
+  "Ghaziabad, Uttar Pradesh",
+  "Gorakhpur, Uttar Pradesh",
   "Gurugram, Haryana",
-  "Ranchi, Jharkhand",
-  "Haldwani, Uttarakhand",
   "Guwahati, Assam",
-  "Kasaragod, Kerala",
+  "Haldwani, Uttarakhand",
+  "Janakpuri, New Delhi",
   "Kanpur, Uttar Pradesh",
+  "Kasaragod, Kerala",
   "Kochi, Kerala",
-  "Pitampura, New Delhi",
+  "Kolkata",
+  "Lucknow, Uttar Pradesh",
   "Meerut, Uttar Pradesh",
   "Muzaffarpur, Bihar",
+  "Patna, Bihar",
+  "Pitampura, New Delhi",
+  "Ranchi, Jharkhand",
   "Srinagar, J&K",
-  "Janakpuri, New Delhi",
-  "Kolkata",
 ];
 
 export default function AppointmentForm() {
   const router = useRouter();
   const [fullName, setFullName] = useState("");
   const [phoneNumber, setPhoneNumber] = useState("");
-  const [center, setCenter] = useState("");
+  const [center, setCenter] = useState("Malviya Nagar, Delhi");
   const [message, setMessage] = useState("");
   const [isLoading, setIsLoading] = useState(false);
   const [errorMessage, setErrorMessage] = useState("");

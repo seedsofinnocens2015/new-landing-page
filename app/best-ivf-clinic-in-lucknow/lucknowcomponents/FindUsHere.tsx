@@ -84,7 +84,7 @@ export default function FindUsHere() {
                 </div>
                 <div className="flex-1 px-4 py-3 bg-white">
                   <p className="text-gray-800 text-base md:text-lg font-medium">
-                  92402 29331
+                  92281 74024
                   </p>
                 </div>
               </div>
